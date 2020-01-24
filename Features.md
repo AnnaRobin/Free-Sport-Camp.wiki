@@ -6,7 +6,6 @@
 * Connexion
 * Déconnexion
 * Mémoriser le mot de passe
-* Création de mot de passe automatique
 * Changement de mot de passe
 * Oubli de mot passe 
 * Message erreur "invalide blabla"

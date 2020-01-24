@@ -29,7 +29,7 @@ Bootstrap:
 * l’**écriture du code plus facile et plus sûre** car le "Garbage Collector" s’occupe de libérer les objets qui ne sont plus utilisés. 
 * Il est **portable**, le code peut être exécuté dans n’importe quel système, pour peu qu’il dispose de la **JVM** (Machine Virtuelle Java).
 * Les **outils** qui permettent de développer en JAVA **sont libres et très complets**.
-* Il est un langage de **haut niveau** (donc la syntaxe est plus proche de l’anglais que de la machine): il résume la plupart des détails complexes tels que la gestion de la mémoire ...
+* Il est un langage de **haut niveau** (donc la syntaxe est plus proche de l’anglais que de la machine) et ses frameworks fournissent des abstractions simplifiant le développement
 * Il permet d'avoir un **système modulaire, flexible et extensible**.
 * Spring permet de **gagner en productivité**.
 * La **gestion de la sécurité et contrôle de données** en entrée et sortie facilitée par Spring.

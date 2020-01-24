@@ -19,6 +19,10 @@ Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en rela
 
 ## [Spogeo](https://positivr.fr/spogeo-application-mobile-trouver-motivation-sport/)
 
+Une application lutte contre la démotivation dans le sport et vous pousse à rencontrer des inconnus qui partagent les mêmes centres d'intérêt que vous.
+
+
+
 ***
 
 

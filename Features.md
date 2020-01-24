@@ -5,7 +5,7 @@
 * Suppression de compte
 * Connexion
 * Déconnexion
-* Mémoriser le mot de passe
+* Mémorisation de l'utilisateur
 * Changement de mot de passe
 * Oubli de mot passe 
 * Message erreur "invalide blabla"

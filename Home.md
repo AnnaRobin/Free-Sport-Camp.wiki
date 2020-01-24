@@ -1,13 +1,13 @@
-Welcome to the Free-Sport-Camp wiki!
+Welcome to the **Free-Sport-Camp** wiki!
 
-Free-Sport-Camp est une application gratuite, qui facilite la mise en relation entre personnes souhaitant pratiquer une activité sportive (essentiellement de cours à pied), de tout niveau. Ou bien pour faire une matche du ping-pong, jouer au foot, donc simplement se motiver pour bouger.
+Free-Sport-Camp est une application gratuite, qui facilite la mise en relation entre personnes souhaitant pratiquer une activité sportive de n'importe quelle  niveau. 
 
-Matin, midi ou soire, vous pouvez
+Selon votre emploie du temps, pour matin, midi ou soir, vous pouvez
 
-- chercher / proposer un activité
-- organiser des compétitions "maison"
-- partager des articles intéressantes
-- se préparer ensemble aux compétitions
-
+- **chercher / proposer un activité** (essentiellement du course aux pieds, mais aussi une match du ping-pong, jouer au football, baby-foot ou aller au gym) 
+- **organiser des compétitions "maison"**
+- ou aller plus loin et se préparer ensemble aux **compétitions plus ambitieuses** (comme le marathon, par exemple ;)
 
 seulement en quelques clics.
+
+

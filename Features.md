@@ -20,7 +20,7 @@
 * Pouvoir choisir entre les créneaux (matin / midi / soir)
 * Pouvoir choisir entre des activités physiques (course à pieds / football / gym / ping-pong / baby-foot) 
 * Pouvoir choisir son niveau (débutant / pratiquant régulier / compétition)
-* Infos sur les autres utilisateurs
+* Afficher les profils des autres utilisateurs
 * Organiser des compétitions "maison"
 * Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
 * Recevoir des notifications par mail

@@ -1,12 +1,37 @@
 
-[Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html)
+## [Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html)
 
-[Spogeo](https://positivr.fr/spogeo-application-mobile-trouver-motivation-sport/)
+Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en relation entre personnes souhaitant pratiquer une activité sportive, de tout niveau.
 
-[Bon APP' sportroops](https://www.frenchweb.fr/bon-app-sportroops-un-reseau-social-pour-sportifs/168407)
+* navigation simple et efficace
+* possibilité de chercher et proposer une activité physique
+* écrans intuitives et épurées 
+* large choix de sport
+* carte intégré
+* liste de sports par distance
+* informations reçus régulièrement (alerte)
+* gratuit
+* support: tout le modèle iPad, iPhone
+* Connexion possible avec FB
+
+***
 
 
-[Need sporty](https://www.needsporty.com/)
+## [Spogeo](https://positivr.fr/spogeo-application-mobile-trouver-motivation-sport/)
+
+***
+
+
+## [Bon APP' sportroops](https://www.frenchweb.fr/bon-app-sportroops-un-reseau-social-pour-sportifs/168407)
+
+***
+
+
+
+## [Need sporty](https://www.needsporty.com/)
+
+***
+## [Meres Sport](https://meres-sport.fr/creer-un-compte)
 
 
 

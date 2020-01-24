@@ -7,7 +7,7 @@
 * Déconnexion
 * Mémorisation de l'utilisateur
 * Changement de mot de passe
-* Oubli de mot passe 
+* Gérer l'oubli de mot de passe 
 * Message erreur "invalide blabla"
 * Message erreur 500 (serveur)
  

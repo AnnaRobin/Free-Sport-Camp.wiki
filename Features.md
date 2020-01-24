@@ -14,7 +14,7 @@
 
 ***
 
-## Fonctionnalités thématiques:
+## Fonctionnalités principales:
 
 * Chercher / proposer une activité physique 
 * Pouvoir choisir entre les créneaux (matin / midi / soir)

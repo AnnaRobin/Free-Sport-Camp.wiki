@@ -4,8 +4,10 @@ Free-Sport-Camp est une application gratuite, qui facilite la mise en relation e
 
 Matin, midi ou soire, vous pouvez
 
-chercher / proposer un activité
-organiser des compétitions "maison"
-partager des articles intéressantes
-se préparer ensemble aux compétitions
+- chercher / proposer un activité
+- organiser des compétitions "maison"
+- partager des articles intéressantes
+- se préparer ensemble aux compétitions
+
+
 seulement en quelques clics.

@@ -3,9 +3,8 @@
 * Création de compte
 * Modification de compte
 * Suppression de compte
-* Authentification (login)
-* Sign in
-* Sign out
+* Connexion
+* Déconnexion
 * Mémoriser le mot de passe
 * Création de mot de passe automatique
 * Changement de mot de passe

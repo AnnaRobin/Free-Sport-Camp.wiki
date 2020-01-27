@@ -38,7 +38,7 @@ Bootstrap:
 ***
 
 
-## Database : MySQL
+## Database : MySQL / Postgres SQL
 
 * En ce moment MySql est la base open source de loin **la plus répandue.**
 * Il gère **plusieurs moteurs au sein d'une seule base**. Chaque table peut utiliser un moteur différent au sein d'une base. Ceci afin d'**optimiser l'utilisation de chaque table**.

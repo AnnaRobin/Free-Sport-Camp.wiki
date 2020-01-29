@@ -1,2 +1,3 @@
 [Se connecter](https://marvelapp.com/4b6e4h3)
-![Philadelphia's Magic Gardens. This place was so cool!]((/Free-Sport-Camp/wiki_assets/actionsSportives.PNG "Philadelphia's Magic Gardens")
+
+<img src="https://github.com/AnnaRobin/Free-Sport-Camp/blob/master/wiki_assets/Wireframe%201.png" alt="Smiley face">

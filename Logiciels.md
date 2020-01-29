@@ -5,7 +5,7 @@
 ## Benchmark:
 [Canva](https://www.canva.com/)
 
-## Wireframes:
+## Wireframe:
 [Marvel](https://marvelapp.com/)
 
 

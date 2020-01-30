@@ -5,3 +5,4 @@
 - hash + salt (salage) (bcrypt)
 - inscription : obligation de cliquer sur le robot
 - connexion (pas connection!!)
+- internalisation (dès le début)

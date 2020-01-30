@@ -8,6 +8,9 @@
 ## Wireframe:
 [Marvel](https://marvelapp.com/)
 
+## Application:
+[Passport JS](http://www.passportjs.org/docs/username-password/)
+
 
 
 

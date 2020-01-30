@@ -7,3 +7,6 @@
 - connexion (pas connection!!)
 - internalisation (dès le début)
 - confirmation par email
+- A/B testing
+- IMM'Situ
+- Club de Bridge(Meylan)

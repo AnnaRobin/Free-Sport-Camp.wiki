@@ -11,3 +11,4 @@
 - IMM'Situ
 - Club de Bridge(Meylan)
 - déconnection
+- logo

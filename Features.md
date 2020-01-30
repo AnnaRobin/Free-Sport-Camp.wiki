@@ -24,6 +24,7 @@
 * Organiser des compétitions "maison"
 * Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
 * Recevoir des notifications par mail
+* Proposer un parcours
 
 ***
 

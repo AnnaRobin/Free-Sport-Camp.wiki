@@ -10,3 +10,4 @@
 - A/B testing
 - IMM'Situ
 - Club de Bridge(Meylan)
+- déconnection

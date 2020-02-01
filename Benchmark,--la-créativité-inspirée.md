@@ -37,7 +37,7 @@ Une application lutte contre la démotivation dans le sport et vous pousse à re
 
 ***
 
-## 1.[Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html)
+## 4. [Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html)
 
 Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en relation entre personnes souhaitant pratiquer une activité sportive, de tout niveau.
 
@@ -54,7 +54,7 @@ Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en rela
 
 
 ***
-## [Meres Sport](https://meres-sport.fr/creer-un-compte)
+## 5. [Meres Sport](https://meres-sport.fr/creer-un-compte)
 
 
 

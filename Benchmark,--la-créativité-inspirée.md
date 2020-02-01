@@ -8,17 +8,34 @@ Pour pouvoir offrir un meilleur service à notre clientèle, c'est toujours une 
 
 Pour créer des relations avec des personnes inconnues dans un domaine particulier ("networking" ou réseautage) il existe déjà beaucoup d’exemple. Donc il est facile de trouver des sites qui aident à met en relation les personnes qui partagent des centres d’intérêt sportifs communs.
 
-1. ## [Sportroops](https://blog-fr.sportroops.com/les-bonnes-raisons-de-devenir-sportrooper/) 
+## 1. [Sportroops](https://blog-fr.sportroops.com/les-bonnes-raisons-de-devenir-sportrooper/) 
 <img src="https://blog-fr.sportroops.com/wp-content/uploads/2016/06/logobg2.png" alt="Smiley face">
 
 Sportroops est un **réseau social** conçu pour aider les sportifs à trouver **le lieu** et **les personnes** qui conviennent, **selon leur activité et leur niveau**. Gratuite sous Android, l’application est disponible dans 338 villes et 48 pays. Elle existe en **cinq langues**, dont le français et l’anglais. 
 
 ***
 
-2. ## [Need Sporty](https://www.needsporty.com/#home)
+## 2. [Need Sporty](https://www.needsporty.com/#home)
+
 <img src="https://www.needsporty.com/images/logotype.png" alt="Smiley face">
 
 
+
+
+
+***
+
+
+## 3. **[Spogeo](https://www.spogeo.com/home)**
+<img src="https://www.spogeo.com/themes/custom/spogeo/logo.svg" alt="Smiley face">
+
+
+
+Une application lutte contre la démotivation dans le sport et vous pousse à rencontrer des inconnus qui partagent les mêmes centres d'intérêt que vous.
+
+
+
+***
 
 ## 1.[Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html)
 
@@ -34,19 +51,6 @@ Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en rela
 * gratuit
 * support: tout le modèle iPad, iPhone
 * Connexion possible avec FB
-
-***
-
-
-## [Spogeo](https://positivr.fr/spogeo-application-mobile-trouver-motivation-sport/)
-
-Une application lutte contre la démotivation dans le sport et vous pousse à rencontrer des inconnus qui partagent les mêmes centres d'intérêt que vous.
-
-
-
-***
-
-
 
 
 ***

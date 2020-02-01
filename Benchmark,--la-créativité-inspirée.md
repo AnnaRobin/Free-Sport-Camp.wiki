@@ -55,6 +55,11 @@ Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en rela
 
 ***
 ## 5. [Meres-sport](https://meres-sport.fr/)
+Mise En Relation Entre Sportifs
+
+Le site a pour nature de **mettre en relation des sportifs**, de **tous niveaux**, de **différentes disciplines**, individuelles ou collectives via des tournois ou match organisés par eux et/ou par les utilisateurs du site dans la plupart des villes de France.
+
+Le site a aussi vocation de **dénicher et/ou de mettre en avant des talents sportifs**, qui ne sont pas sous les projecteurs, de leur permettre de franchir un nouveau cap. Vous aurez donc la possibilité de les suivre et de connaître leur évolution.
 
 
 

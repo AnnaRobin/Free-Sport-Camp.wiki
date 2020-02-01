@@ -4,7 +4,7 @@
 
 
 
-Pour pouvoir offrir un meilleur service à notre clientèle, c'est toujours une bonne idée de se comparer avec les autres sites offrant un service similaire. Nous pouvons s’inspirer, adapter leurs solutions et propositions aux besoins de nos clients. 
+Pour pouvoir offrir un meilleur service à notre clientèle, c'est toujours une bonne idée de se comparer avec les autres sites offrant un service similaire (benchmarking concurrentiel). Nous pouvons s’inspirer, adapter leurs solutions et propositions aux besoins de nos clients. 
 
 Pour créer des relations avec des personnes inconnues dans un domaine particulier ("networking" ou réseautage) il existe déjà beaucoup d’exemple. Donc il est facile de trouver des sites qui aident à met en relation les personnes qui partagent des centres d’intérêt sportifs communs.
 

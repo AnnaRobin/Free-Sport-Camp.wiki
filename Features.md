@@ -10,6 +10,7 @@
 * Gérer l'oubli de mot de passe 
 * Message erreur "invalide blabla"
 * Message erreur 500 (serveur)
+* Vérification si l'utilisateur n'est pas un robot
  
 
 ***

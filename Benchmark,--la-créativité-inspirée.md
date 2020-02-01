@@ -8,7 +8,8 @@ Pour pouvoir offrir un meilleur service à notre clientèle, c'est toujours une 
 
 Pour créer des relations avec des personnes inconnues dans un domaine particulier ("networking" ou réseautage) il existe déjà beaucoup d’exemple. Donc il est facile de trouver des sites qui aident à met en relation les personnes qui partagent des centres d’intérêt sportifs communs.
 
-1. ## [Sportroops](https://blog-fr.sportroops.com/les-bonnes-raisons-de-devenir-sportrooper/) https://blog-fr.sportroops.com/wp-content/uploads/2016/06/logobg2.png
+1. ## [Sportroops](https://blog-fr.sportroops.com/les-bonnes-raisons-de-devenir-sportrooper/) 
+<img src="https://blog-fr.sportroops.com/wp-content/uploads/2016/06/logobg2.png" alt="Smiley face">
 
 ## 1.[Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html)
 

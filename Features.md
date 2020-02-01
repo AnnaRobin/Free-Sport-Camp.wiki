@@ -1,4 +1,4 @@
-## Fonctionnalités techniques: 
+## Fonctionnalités - pour n’importe quel site: 
 
 * Création de compte
 * Modification de compte

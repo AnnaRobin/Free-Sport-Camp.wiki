@@ -13,6 +13,8 @@ Pour créer des relations avec des personnes inconnues dans un domaine particuli
 
 Sportroops est un **réseau social** conçu pour aider les sportifs à trouver **le lieu** et **les personnes** qui conviennent, **selon leur activité et leur niveau**. Gratuite sous Android, l’application est disponible dans 338 villes et 48 pays. Elle existe en **cinq langues**, dont le français et l’anglais. 
 
+***
+
 2. ## [Need Sporty](https://www.needsporty.com/#home)
 <img src="https://www.needsporty.com/images/logotype.png" alt="Smiley face">
 
@@ -45,13 +47,7 @@ Une application lutte contre la démotivation dans le sport et vous pousse à re
 ***
 
 
-## [Bon APP' sportroops](https://www.frenchweb.fr/bon-app-sportroops-un-reseau-social-pour-sportifs/168407)
 
-***
-
-
-
-## [Need sporty](https://www.needsporty.com/)
 
 ***
 ## [Meres Sport](https://meres-sport.fr/creer-un-compte)

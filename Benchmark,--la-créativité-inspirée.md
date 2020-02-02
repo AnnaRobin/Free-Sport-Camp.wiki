@@ -31,7 +31,8 @@ Sportroops est un **réseau social** conçu pour aider les sportifs à trouver *
 
 
 
-Une application lutte contre la démotivation dans le sport et vous pousse à rencontrer des inconnus qui partagent les mêmes centres d'intérêt que vous.
+Une application **lutte contre la démotivation** dans le sport et pousse les gens à rencontrer des inconnus qui partagent les mêmes centres d'intérêt que vous.
+Courir, faire du fitness, de la musculation ou encore une partie de golf, Spogeo vous permet de trouver de nouveaux partenaires sportifs afin de pratiquer et partager, ensemble une activité sportive.
 
 
 

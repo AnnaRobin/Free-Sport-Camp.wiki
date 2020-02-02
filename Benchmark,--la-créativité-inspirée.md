@@ -1,6 +1,6 @@
 
 
-<img src="https://github.com/AnnaRobin/Free-Sport-Camp/blob/master/wiki_assets/benchmarking.png" width="300" alt="Smiley face">
+<img src="https://github.com/AnnaRobin/Free-Sport-Camp/blob/master/wiki_assets/benchmarking.png" width="300" alt="Smiley face" style="margin:auto;display: block;">
 
 
 

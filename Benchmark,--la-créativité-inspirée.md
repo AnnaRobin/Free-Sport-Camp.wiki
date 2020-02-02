@@ -1,6 +1,7 @@
 
-
+<p align="center">
 <img src="https://github.com/AnnaRobin/Free-Sport-Camp/blob/master/wiki_assets/benchmarking.png" width="300" alt="Smiley face">
+</p>
 
 
 
@@ -8,16 +9,13 @@ Pour pouvoir offrir un meilleur service à notre clientèle, c'est toujours une 
 
 Pour créer des relations avec des personnes inconnues dans un domaine particulier ("networking" ou réseautage) il existe déjà beaucoup d’exemple. Donc il est facile de trouver des sites qui aident à met en relation les personnes qui partagent des centres d’intérêt sportifs communs.
 
-## 1. [Sportroops](https://blog-fr.sportroops.com/les-bonnes-raisons-de-devenir-sportrooper/) 
-<img src="https://blog-fr.sportroops.com/wp-content/uploads/2016/06/logobg2.png" alt="Smiley face">
+## 1. [Sportroops](https://blog-fr.sportroops.com/les-bonnes-raisons-de-devenir-sportrooper/) <img src="https://blog-fr.sportroops.com/wp-content/uploads/2016/06/logobg2.png" width="100" alt="Smiley face">
 
 Sportroops est un **réseau social** conçu pour aider les sportifs à trouver **le lieu** et **les personnes** qui conviennent, **selon leur activité et leur niveau**. Gratuite sous Android, l’application est disponible dans 338 villes et 48 pays. Elle existe en **cinq langues**, dont le français et l’anglais. 
 
 ***
 
-## 2. [Need Sporty](https://www.needsporty.com/#home)
-
-<img src="https://www.needsporty.com/images/logotype.png" alt="Smiley face">
+## 2. [Need Sporty](https://www.needsporty.com/#home) <img src="https://www.needsporty.com/images/logotype.png" width="100" alt="Smiley face">
 
 
 
@@ -26,8 +24,7 @@ Sportroops est un **réseau social** conçu pour aider les sportifs à trouver *
 ***
 
 
-## 3. **[Spogeo](https://www.spogeo.com/home)**
-<img src="https://www.spogeo.com/themes/custom/spogeo/logo.svg" alt="Smiley face">
+## 3. **[Spogeo](https://www.spogeo.com/home)** <img src="https://www.spogeo.com/themes/custom/spogeo/logo.svg" width="100" alt="Smiley face">
 
 
 
@@ -38,9 +35,9 @@ courir, faire du fitness, de la musculation ou encore une partie de golf, Spogeo
 
 ***
 
-## 4. [Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html)
+## 4. [Bonjour Sportif!](http://appli-phone.com/bonjour-sportif/index.html) Pas de LOGO!
 
-Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en relation entre personnes souhaitant pratiquer une activité sportive, de tout niveau.
+Bonjour Sportif une application pour **iPhone et iPad** qui facilite la** mise en relation** entre personnes souhaitant pratiquer une **activité sportive**, de **tout niveau**.
 
 * navigation simple et efficace
 * possibilité de chercher et proposer une activité physique
@@ -55,8 +52,7 @@ Bonjour Sportif une application pour iPhone et iPad qui facilite la mise en rela
 
 
 ***
-## 5. [Meres-sport](https://meres-sport.fr/)
-<img src="https://meres-sport.fr/img/logo.9fcc56bf.png" alt="Smiley face">
+## 5. [Meres-sport](https://meres-sport.fr/) <img src="https://meres-sport.fr/img/logo.9fcc56bf.png" width="100" alt="Smiley face">
 
 Mise En Relation Entre Sportifs
 
@@ -65,6 +61,7 @@ Le site a pour nature de **mettre en relation des sportifs**, de **tous niveaux*
 Le site a aussi vocation de **dénicher et/ou de mettre en avant des talents sportifs**, qui ne sont pas sous les projecteurs, de leur permettre de franchir un nouveau cap. Vous aurez donc la possibilité de les suivre et de connaître leur évolution.
 
 ***
+## Conclusion
 
 
 

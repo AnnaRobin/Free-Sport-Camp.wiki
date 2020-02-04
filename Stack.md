@@ -1,4 +1,4 @@
-## Front : React / JavaScript, Bootstrap, Reactstrap
+## Front : JavaScript / Reactstrap
 ***
 
 
@@ -24,7 +24,7 @@ Bootstrap:
 
 ***
 
-## Back : Spring / Java
+## Back :  Java / Spring boot
 
 * JAVA (un langage **orienté objet**) est relativement **facile à apprendre**.
 * Il possède une **documentation bien fournie**.
@@ -40,7 +40,7 @@ Bootstrap:
 ***
 
 
-## Database : MySQL / Postgres SQL
+## Database : MySQL 
 
 * En ce moment MySql est la base open source de loin **la plus répandue.**
 * Il gère **plusieurs moteurs au sein d'une seule base**. Chaque table peut utiliser un moteur différent au sein d'une base. Ceci afin d'**optimiser l'utilisation de chaque table**.

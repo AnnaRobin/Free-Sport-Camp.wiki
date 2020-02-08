@@ -17,6 +17,8 @@ Sportroops est un **réseau social** conçu pour aider les sportifs à trouver *
 
 ## 2. [Need Sporty](https://www.needsporty.com/#home) <img src="https://www.needsporty.com/images/logotype.png" width="100" alt="Smiley face">
 
+application multisports pour trouver facilement et rapidement des sportifs autour de vous.
+
 
 
 

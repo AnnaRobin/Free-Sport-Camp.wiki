@@ -100,7 +100,15 @@ Les ambitions ce cette application sont
 
 Mes **concurrents directs** sont d’**autres applications et sites internet** de ce secteur. La chance que j'ai, c’est qu’aujourd’hui sur ce secteur concurrentiel, il n’existe aucun réel leader.
 
-Mes **concurrents indirects**, sont les **complexes de sports du coin**, qui font leurs recherches en interne mais aussi **les réseaux sociaux** comme Facebook. C’est deux types de concurrence ont peu de poids car elles sont trop limitées et éparpillées en au niveau de leurs utilisateurs.*/
+Mes **concurrents indirects**, sont les **complexes de sports du coin**, qui font leurs recherches en interne mais aussi **les réseaux sociaux** comme Facebook. C’est deux types de concurrence ont peu de poids car elles sont trop limitées et éparpillées  au niveau de leurs utilisateurs.
+
+En se concentrant à mes objectives, FSC a plein d'avantages pour ses utilisateurs:
+* entièrement **gratuit** (ex. comme Need Sporty, Spogeo ou Bonjour Sportif!)
+* réservé aux **employées de SG** (qui permet de regrouper une communauté d'enterieur)
+* accessible par **téléphone et ordinateur** (cette dernière possibilité est rare)
+* accessible en **française** et également en **anglaise** (ex. comme Sportroops, Spogeo ou JooSport)
+* il n'a **pas de fonction "annexe"** (ex comme l'affichage du météo et des quizzes chez Cleec) - application legère et performante
+* il n'offre que 4 type des activités à la base pour **éviter d'éparpillage** (qui n'est pas le cas chez les autres sites)
 
 
 

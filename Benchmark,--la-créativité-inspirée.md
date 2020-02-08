@@ -83,20 +83,24 @@ Avec cette application les utilisateurs peuvent **trouver un partenaire sportif*
 
 _Il se présente:_
 
-JooSport est une plateforme sociale dédiée au sport, dans le but de **promouvoir le sport, pour tous, partout.**Comment ? En facilitant et simplifiant **l’accès à la « bonne » pratique sportive**, l’organisation de projets liés au sport, la découverte de sports, **le partage de l’information** événementielle sportive localisée, et le financement participatif.
+JooSport est une plateforme sociale dédiée au sport, dans le but de **promouvoir le sport, pour tous, partout.**Comment ? En facilitant et simplifiant** l’accès à la « bonne » pratique sportive**, l’organisation de projets liés au sport, la découverte de sports, **le partage de l’information** événementielle sportive localisée, et le financement participatif.
 
 Le sport se pratique **au travail**, après un séjour en **établissement de santé**, ou encore dans le cadre d’une **pratique libre en tant que citoyen**, JooSport se décline à chaque usage par secteur d’activité .
 
 ***
 
 
-## Positionnement de Free-Code-Camp
+## Positionnement de Free-Sport-Camp
 
 
-Cible: **
+Les ambitions ce cette application sont 
+1. regrouper une communauté des employées de SG en France autour de la pratique du sport
+2. permettre aux sportifs de pratiquer du sport avec des individus qu’ils connaissent ou non
 
-Nos **concurrents directs** sont d’**autres applications** et sites internet de ce secteur. La chance que nous avons, c’est qu’aujourd’hui sur ce secteur concurrentiel, il n’existe aucun réel leader.
-Non **concurrents indirects**, sont les **complexes de sports du coin**, qui font leurs recherches en interne mais aussi **les réseaux sociaux** comme Facebook. C’est deux types de concurrence ont peu de poids car elles sont trop limitées et éparpillées en au niveau de leurs utilisateurs.*/
+
+Mes **concurrents directs** sont d’**autres applications et sites internet** de ce secteur. La chance que j'ai, c’est qu’aujourd’hui sur ce secteur concurrentiel, il n’existe aucun réel leader.
+
+Mes **concurrents indirects**, sont les **complexes de sports du coin**, qui font leurs recherches en interne mais aussi **les réseaux sociaux** comme Facebook. C’est deux types de concurrence ont peu de poids car elles sont trop limitées et éparpillées en au niveau de leurs utilisateurs.*/
 
 
 

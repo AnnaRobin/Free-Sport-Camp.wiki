@@ -12,3 +12,4 @@
 - Club de Bridge(Meylan)
 - déconnection
 - logo
+- JS coach

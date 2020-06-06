@@ -23,10 +23,7 @@
 * Proposer une activité physique (course à pieds / football / gym / ping-pong / baby-foot / autre) - lieu, parcours ...
 * Organiser (proposer) des compétitions "maison"
 * Afficher les profils des autres utilisateurs
-* Recevoir des notifications par mail / sms
-
-* Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
-
+* Recevoir des notifications par mail (/ sms)
 
 
 ***
@@ -41,6 +38,7 @@
 * Calendrier mensuel personnalisé 
 * Historique des activités
 * "Le bon coin maison" (avec des équipements de sport)
+* Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
 
 
 

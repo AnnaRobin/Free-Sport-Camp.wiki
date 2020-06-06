@@ -18,13 +18,15 @@
 ## Fonctionnalités principales (en ordre):
 
 * Chercher une activité physique (course à pieds / football / gym / ping-pong / baby-foot) 
-* Proposer une activité physique (course à pieds / football / gym / ping-pong / baby-foot / autre) - lieu, parcours ...
 * Pouvoir choisir entre les créneaux (matin / midi / soir)
 * Pouvoir choisir son niveau (débutant / pratiquant régulier / compétition)
+* Proposer une activité physique (course à pieds / football / gym / ping-pong / baby-foot / autre) - lieu, parcours ...
+* Organiser (proposer) des compétitions "maison"
 * Afficher les profils des autres utilisateurs
-* Organiser des compétitions "maison"
-* Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
 * Recevoir des notifications par mail / sms
+
+* Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
+
 
 
 ***
@@ -32,13 +34,16 @@
 
 ## Fonctionnalités annexes (en ordre):
 
-* Historique des activités
 * Messagerie
-* Partager des informations sur "le mur" (articles, playlist, informations sur les compétitions ...)
-* "Le bon coin maison" (avec des équipements de sport)
 * Demander l'intervention d'un modérateur 
+* Partager des informations sur "le mur" (articles, playlist, informations sur les compétitions ...)
 * Calendrier hebdomadaire avec des événements collectifs
 * Calendrier mensuel personnalisé 
+* Historique des activités
+* "Le bon coin maison" (avec des équipements de sport)
+
+
+
 
 
 

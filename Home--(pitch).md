@@ -1,4 +1,4 @@
-Welcome to the **Free-Sport-Camp** wiki!
+Bienvenue sur le wiki du **Free-Sport-Camp**!
 
 Free-Sport-Camp est une application gratuite, qui facilite la mise en relation entre personnes souhaitant pratiquer une activité sportive de n'importe quelle  niveau. 
 
@@ -12,6 +12,6 @@ seulement en quelque clics.
 
 
 ***
-Welcome to the **Free-Sport-Camp** wiki!
+Welcome to **Free-Sport-Camp** wiki!
 
 

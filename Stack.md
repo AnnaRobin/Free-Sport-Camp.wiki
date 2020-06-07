@@ -1,4 +1,4 @@
-## Front : JavaScript / Reactstrap
+## Front : React / Reactstrap
 ***
 
 

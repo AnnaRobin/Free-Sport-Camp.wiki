@@ -11,3 +11,7 @@ Selon votre emploi du temps, pour matin, midi ou soir, vous pouvez
 seulement en quelque clics.
 
 
+***
+Welcome to the **Free-Sport-Camp** wiki!
+
+

@@ -20,5 +20,9 @@ Free-Sport-Camp is a free application, which simplifies the connection between p
 Get involved in whatever way you can, depending on your schedule (morning, noon or evening), you can
 
 - **search / propose an activity** (primarily running, but also ping-pong, football, table soccer, or gym)
+- **organize "inter-house" competitions**
+- or to go even further and prepare together for **more ambitious competitions** (like the marathon, for example;)
+
+ it's only a few clicks away. 
 
 

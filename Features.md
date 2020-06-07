@@ -24,6 +24,7 @@
 * Organiser (proposer) des compétitions "maison"
 * Afficher les profils des autres utilisateurs
 * Recevoir des notifications par mail (/ sms)
+* Version anglais
 
 
 ***

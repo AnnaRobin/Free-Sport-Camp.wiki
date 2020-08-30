@@ -17,7 +17,7 @@
 
 ## Fonctionnalités principales (en ordre):
 
-* Chercher une activité physique (course à pieds / football / gym / ping-pong / baby-foot) 
+* Chercher une activité physique (course à pieds / football / ping-pong / baby-foot) 
 * Pouvoir choisir entre les créneaux (matin / midi / soir)
 * Pouvoir choisir son niveau (débutant / pratiquant régulier / compétition)
 * Proposer une activité physique (course à pieds / football / gym / ping-pong / baby-foot / autre) - lieu, parcours ...

@@ -1,59 +1,58 @@
-## Funcionnalités - lot 1.
+## Fonctionnalités - lot 1.
 
 Compte
 > * Création de compte 
-> * Modification de compte
+> * Connexion au compte
+> * Désactiver le compte
+> * Déconnexion
+
+Profile
+> * Création / édition de profil
+> * Visualisation de profil
+
+Activités
+> * Pouvoir chercher une activité physique (course à pieds / football / ping-pong / baby-foot) 
+> * Pouvoir choisir son niveau (débutant / pratiquant régulier / compétition)
+> * Pouvoir choisir un endroit pour le sport
+> * Pouvoir choisir entre les créneaux (matin / midi / soir)
+> * Pouvoir supprimer son inscription
+> * Pouvoir proposer / supprimer une activité physique 
+> * Pouvoir voir les profils des autres utilisateurs, inscrits sur le même événement 
+> * Visualisation des activités de l'utilisateur (passés, et à venir)
+> * Visualisation des annonces de l'utilisateur (passés, et à venir)
+
+Divers
+> * Voir ensemble l'utilité du site ("Notre mission")
 
 
-## Fonctionnalités - pour n’importe quel site: 
+## Fonctionnalités - lot 2.
 
-* Création de compte
-* Modification de compte
-* Suppression de compte
-* Connexion
-* Déconnexion
-* Mémorisation de l'utilisateur
-* Changement de mot de passe
-* Gérer l'oubli de mot de passe 
-* Message erreur "invalide blabla"
-* Message erreur 500 (serveur)
-* Vérification si l'utilisateur n'est pas un robot
+Compte
+> * Gestion de mot de passe oublié
+> * Confirmation de l'inscription via email
+> * Gestion de changement de mot de passe
+
+Divers
+> * Site bilingue (FR/EN)
+> * Suggestion des activités personnalisés sue la page d'accueil (après la connexion)
  
+## Fonctionnalités - lot 3.
 
-***
+Compte
+> * Connexion avec un autre compte
+> * Mémorisation de l'utilisateur
+> * Vérification si l'utilisateur n'est pas un robot
 
-## Fonctionnalités principales (en ordre):
-
-* Chercher une activité physique (course à pieds / football / ping-pong / baby-foot) 
-* Pouvoir choisir entre les créneaux (matin / midi / soir)
-* Pouvoir choisir son niveau (débutant / pratiquant régulier / compétition)
-* Proposer une activité physique (course à pieds / football / gym / ping-pong / baby-foot / autre) - lieu, parcours ...
-* Organiser (proposer) des compétitions "maison"
-* Afficher les profils des autres utilisateurs
-* Recevoir des notifications par mail (/ sms)
-* Version anglais
-
-
-***
+Divers
+> * Affichage le nombre des utilisateurs inscrits au site (au page d'accueil)
+> * Recevoir des notifications par mail (ou sms)
+> * Messagerie (salons thématiques ou chat) avec modérateur
+> * Partager des informations sur "le mur" (articles, playlist, informations sur les compétitions ...)
+> * Calendrier avec tous les événements 
 
 
-## Fonctionnalités annexes (en ordre):
 
-* Messagerie
-* Demander l'intervention d'un modérateur 
-* Partager des informations sur "le mur" (articles, playlist, informations sur les compétitions ...)
-* Calendrier hebdomadaire avec des événements collectifs
-* Calendrier mensuel personnalisé 
-* Historique des activités
-* "Le bon coin maison" (avec des équipements de sport)
-* Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
 
-# Inscription
-* connection with an other account
-* connection with an existing account 
-* icons 
-* capthca
-* confirmation by e-mail
 
 
 

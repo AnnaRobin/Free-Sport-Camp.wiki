@@ -1,3 +1,10 @@
+## Funcionnalités - lot 1.
+
+Compte
+> Création de compte 
+> Modification de compte
+
+
 ## Fonctionnalités - pour n’importe quel site: 
 
 * Création de compte

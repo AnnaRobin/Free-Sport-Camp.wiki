@@ -15,7 +15,7 @@ Activités
 > * Pouvoir choisir son niveau (débutant / pratiquant régulier / compétition)
 > * Pouvoir choisir un endroit pour le sport
 > * Pouvoir choisir entre les créneaux (matin / midi / soir)
-> * Pouvoir supprimer son inscription
+> * Pouvoir s'inscrire et supprimer son inscription
 > * Pouvoir proposer / supprimer une activité physique 
 > * Pouvoir voir les profils des autres utilisateurs, inscrits sur le même événement 
 > * Visualisation des activités de l'utilisateur (passés, et à venir)

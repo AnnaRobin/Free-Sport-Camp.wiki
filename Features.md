@@ -41,6 +41,13 @@
 * "Le bon coin maison" (avec des équipements de sport)
 * Se préparer aux défis "plus ambitieux" (ex: un Marathon), éventuellement avec un coach (payant)
 
+# Inscription
+* connection with an other account
+* connection with an existing account 
+* icons 
+* capthca
+* confirmation by e-mail
+
 
 
 

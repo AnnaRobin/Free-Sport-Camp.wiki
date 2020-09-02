@@ -20,6 +20,7 @@ Activités
 > * Pouvoir voir les profils des autres utilisateurs, inscrits sur le même événement 
 > * Visualisation des activités de l'utilisateur (passés, et à venir)
 > * Visualisation des annonces de l'utilisateur (passés, et à venir)
+> * Recevoir un "alert" message sur la site principale,si événement a été annulé
 
 Divers
 > * Voir ensemble l'utilité du site ("Notre mission")
@@ -34,7 +35,7 @@ Compte
 
 Divers
 > * Site bilingue (FR/EN)
-> * Recevoir un email, si l'événement est supprimé
+> * Recevoir un email, si l'événement a été supprimé
 > * Suggestion des activités personnalisés sue la page d'accueil (après la connexion)
  
 ## Fonctionnalités - lot 3.

@@ -34,6 +34,7 @@ Compte
 
 Divers
 > * Site bilingue (FR/EN)
+> * Recevoir un email, si l'événement est supprimé
 > * Suggestion des activités personnalisés sue la page d'accueil (après la connexion)
  
 ## Fonctionnalités - lot 3.

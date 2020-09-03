@@ -21,6 +21,12 @@ Activités
 > * Visualisation des activités de l'utilisateur (passés, et à venir)
 > * Visualisation des annonces de l'utilisateur (passés, et à venir)
 > * Recevoir un "alert" message sur la site principale,si événement a été annulé
+> * Pouvoir contacter l'administrateur
+
+Admin
+> * Pouvoir visualiser la profile de tout le monde
+> * Pouvoir bloquer les utilisateurs
+> * Pouvoir supprimer des événements
 
 Divers
 > * Voir ensemble l'utilité du site ("Notre mission")
@@ -51,6 +57,10 @@ Divers
 > * Messagerie (salons thématiques ou chat) avec modérateur
 > * Partager des informations sur "le mur" (articles, playlist, informations sur les compétitions ...)
 > * Calendrier avec tous les événements 
+
+Admin
+> * Pouvoir supprimer des messages
+
 
 
 

@@ -28,7 +28,7 @@ Admin
 > * Pouvoir bloquer les utilisateurs
 > * Pouvoir supprimer des événements
 
-Divers
+UX
 > * Voir ensemble l'utilité du site ("Notre mission")
 
 
@@ -39,7 +39,7 @@ Compte
 > * Confirmation de l'inscription via email
 > * Gestion de changement de mot de passe
 
-Divers
+UX
 > * Site bilingue (FR/EN)
 > * Recevoir un email, si l'événement a été supprimé
 > * Suggestion des activités personnalisés sue la page d'accueil (après la connexion)
@@ -51,7 +51,7 @@ Compte
 > * Mémorisation de l'utilisateur
 > * Vérification si l'utilisateur n'est pas un robot
 
-Divers
+UX
 > * Affichage le nombre des utilisateurs inscrits au site (au page d'accueil)
 > * Recevoir des notifications par mail (ou sms)
 > * Messagerie (salons thématiques ou chat) avec modérateur

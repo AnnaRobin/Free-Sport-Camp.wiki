@@ -2,8 +2,8 @@
 
 [Xtensio](https://freesportcamp.xtensio.com/edit/ci9j6741)
 
-## Benchmark:
-[Canva](https://www.canva.com/)
+## Sitemap:
+[GlooMaps](https://www.gloomaps.com/nmRHmcivcb)
 
 ## Wireframe:
 [Marvel](https://marvelapp.com/)

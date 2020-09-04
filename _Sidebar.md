@@ -2,6 +2,9 @@
 * [Benchmark](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Benchmark,--la-cr%C3%A9ativit%C3%A9-inspir%C3%A9e)
 * [Personae](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Personae)
 * [Features](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Features-(en-ordre))
+   * [lot 1](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Features-(en-ordre)#fonctionnalit%C3%A9s---lot-1)
+   * [lot 2](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Features-(en-ordre)#fonctionnalit%C3%A9s---lot-2)
+   * [lot 3](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Features-(en-ordre)#fonctionnalit%C3%A9s---lot-3)
 * [Sitemap](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Sitemap)
 * Wireframes
    * Home

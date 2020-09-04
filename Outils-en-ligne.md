@@ -9,8 +9,7 @@
 [Marvel](https://marvelapp.com/)
 (ou pas..?)
 
-## Application:
-[Passport JS](http://www.passportjs.org/docs/username-password/)
+
 
 
 

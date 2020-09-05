@@ -17,6 +17,7 @@ Activités
 > * Pouvoir choisir entre les créneaux (matin / midi / soir)
 > * Pouvoir s'inscrire et supprimer son inscription
 > * Pouvoir proposer / supprimer une activité physique 
+> * Disparition de l'annonce, tant qu'il n'y a plus de places disponibles
 > * Pouvoir voir les profils des autres utilisateurs, inscrits sur le même événement 
 > * Visualisation des activités de l'utilisateur (passés, et à venir)
 > * Visualisation des annonces de l'utilisateur (passés, et à venir)

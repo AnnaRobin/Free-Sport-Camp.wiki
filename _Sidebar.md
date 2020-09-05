@@ -17,8 +17,8 @@
   * Mes annonces
   * Mon profil
   * Editer mon profil
-  * Désactiver mon profil
   * Changement de mot de passe
+  * Désactiver mon profil
   * Contact
   * Liste des membres - ADMIN
   * Compte des membres - ADMIN

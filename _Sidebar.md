@@ -6,8 +6,8 @@
    * [lot 2](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Features-(en-ordre)#fonctionnalit%C3%A9s---lot-2)
    * [lot 3](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Features-(en-ordre)#fonctionnalit%C3%A9s---lot-3)
 * [Sitemap](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Sitemap)
-* Wireframes
-   * Home
+* [Wireframes](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes)
+   *  [Home](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#1-home)
    *  Connexion
   * Inscription
   * Mission

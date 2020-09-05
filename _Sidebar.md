@@ -13,9 +13,9 @@
   * Mission
   * Liste des annonces
   * Vos annonces
-  * Compte, profil
-  * Mes activités
+  * Compte (mes activités)
   * Mes annonces
+  * Mon profil
   * Editer mon profil
   * Désactiver mon profil
   * Changement de mot de passe

@@ -8,20 +8,20 @@
 * [Sitemap](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Sitemap)
 * [Wireframes](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes)
    *  [Home](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#1-home)
-   *  Connexion
-  * Inscription
-  * Mission
-  * Liste des annonces
-  * Vos annonces
-  * Compte (mes activités)
-  * Mes annonces
-  * Mon profil
-  * Editer mon profil
-  * Changement de mot de passe
-  * Désactiver mon profil
-  * Contact
-  * Liste des membres - ADMIN
-  * Compte des membres - ADMIN
+   *  [Connexion](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#2-connexion)
+   * [Inscription](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#3-inscription)
+   * [Mission](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#4-mission)
+   * [Liste des annonces](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#5-liste-des-annonces)
+   * [Vos annonces](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#6-vos-annonces)
+   * [Compte / mes activités](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#7-compte-mes-activit%C3%A9s)
+   * [Compte / mes annonces](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#8-compte-mes-annonces)
+   * [Compte / mon profil](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#9-compte-mon-profil)
+   * [Editer mon profil](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#10-editer-mon-profil)
+   * [Changement de mot de passe](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#11-changement-de-mot-de-passe)
+   * [Désactiver mon profil](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#12-d%C3%A9sactiver-mon-profil)
+   * Contact[Contact](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#13-contact)
+   * [Liste des membres - ADMIN](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#14-liste-des-membres---admin)
+   * [compte des membres - ADMIN](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Wireframes#15-compte-des-membres---admin)
 * [Stack](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Stack)
 * [Images](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Images)
 * [Outils en ligne](https://github.com/AnnaRobin/Free-Sport-Camp/wiki/Outils-en-ligne)

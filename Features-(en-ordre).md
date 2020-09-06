@@ -25,8 +25,8 @@ Activités
 > * Pouvoir contacter l'administrateur
 
 Admin
-> * Pouvoir visualiser la profile de tout le monde
-> * Pouvoir bloquer les utilisateurs
+> * Pouvoir visualiser la profile et des informations de tout le monde
+> * Pouvoir bloquer et débloquer les utilisateurs
 > * Pouvoir supprimer des événements
 
 UX
@@ -38,6 +38,10 @@ UX
 Compte
 > * Gestion de mot de passe oublié
 > * Confirmation de l'inscription via email
+> * Gestion de changement de mot de passe
+
+Admin
+> * Affichage des activités
 > * Gestion de changement de mot de passe
 
 UX

@@ -10,6 +10,10 @@
 
 
 ## Logo:
+[Hatchful](https://hatchful.shopify.com/fr/)
+
+## Slides:
+[Slidescarnival](https://www.slidescarnival.com/category/free-templates)
 
 
 

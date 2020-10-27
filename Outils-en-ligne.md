@@ -15,7 +15,8 @@
 ## Slides:
 [Slidescarnival](https://www.slidescarnival.com/category/free-templates)
 
-
+## Diagrammes:
+[Visual Paradigm](https://online.visual-paradigm.com/fr/)
 
 
 
